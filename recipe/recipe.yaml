@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.0"
+  version: "0.5.0"
 
 package:
   name: hidimstat
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/h/hidimstat/hidimstat-${{ version }}.tar.gz
-  sha256: 4d5ada7875c0328ce334634bde22674b42201d3db647cd47f864977901841411
+  sha256: f9b0cc616c1645abac389faa0513644944ad5846b269fe3aa4543f4ed5b893d4
 
 build:
   number: 0
@@ -26,7 +26,7 @@ requirements:
     - python >=${{ python_min }}
     - joblib >=1.4
     - packaging
-    - pandas >=2.2
+    - pandas >=2.2,<3.1
     - scikit-learn >=1.6
     - scipy >=1.13
     - tqdm >=4.66.3
